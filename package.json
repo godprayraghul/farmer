@@ -1,0 +1,20 @@
+{
+  "name": "farmer-vegetable-market",
+  "version": "1.0.0",
+  "description": "A simple vegetable marketplace with a frontend and Express backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "farmers",
+    "vegetables",
+    "marketplace",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
